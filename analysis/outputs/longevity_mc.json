@@ -1,0 +1,71 @@
+{
+  "vendor": {
+    "base": {
+      "survival_120m": 0.17,
+      "median_death_month": 21,
+      "median_arr_120m": 29770000
+    },
+    "market shut": {
+      "survival_120m": 0.149,
+      "median_death_month": 21,
+      "median_arr_120m": 32435000
+    },
+    "market open": {
+      "survival_120m": 0.232,
+      "median_death_month": 21,
+      "median_arr_120m": 25220000
+    },
+    "churn 20 %": {
+      "survival_120m": 0.193,
+      "median_death_month": 21,
+      "median_arr_120m": 22620000
+    },
+    "shock 8 %": {
+      "survival_120m": 0.192,
+      "median_death_month": 21,
+      "median_arr_120m": 28210000
+    }
+  },
+  "lender": {
+    "peer, screen 0 %": {
+      "accepted_default_rate": 0.82,
+      "margin_per_loan": -5085.33,
+      "loans_per_month_to_cover_60k_fixed": null
+    },
+    "peer, screen 30 %": {
+      "accepted_default_rate": 0.655,
+      "margin_per_loan": -3628.12,
+      "loans_per_month_to_cover_60k_fixed": null
+    },
+    "peer, screen 60 %": {
+      "accepted_default_rate": 0.49,
+      "margin_per_loan": -2170.92,
+      "loans_per_month_to_cover_60k_fixed": null
+    },
+    "peer, screen 90 %": {
+      "accepted_default_rate": 0.325,
+      "margin_per_loan": -713.72,
+      "loans_per_month_to_cover_60k_fixed": null
+    },
+    "ceiling, screen 0 %": {
+      "accepted_default_rate": 0.82,
+      "margin_per_loan": -4680.99,
+      "loans_per_month_to_cover_60k_fixed": null
+    },
+    "ceiling, screen 30 %": {
+      "accepted_default_rate": 0.655,
+      "margin_per_loan": -2853.16,
+      "loans_per_month_to_cover_60k_fixed": null
+    },
+    "ceiling, screen 60 %": {
+      "accepted_default_rate": 0.49,
+      "margin_per_loan": -1025.32,
+      "loans_per_month_to_cover_60k_fixed": null
+    },
+    "ceiling, screen 90 %": {
+      "accepted_default_rate": 0.325,
+      "margin_per_loan": 802.52,
+      "loans_per_month_to_cover_60k_fixed": 74.8
+    }
+  }
+}

@@ -1,0 +1,607 @@
+{
+  "concept": "credit-backed leveraged trading - structural leverage model",
+  "caveat": "Structural model with assumed parameters, NOT calibrated to any real book. Purpose: establish the sign and order of magnitude of the leverage/close-out/recovery relationship, not a forecast.",
+  "deterministic": [
+    {
+      "broker_leverage_m": 1,
+      "C_over_L": 0.0,
+      "account_cash_A": 1.0,
+      "gross_notional_N": 1.0,
+      "effective_leverage_on_own_capital": null,
+      "adverse_move_to_closeout_pct": -50.0,
+      "adverse_move_to_total_loss_of_own_capital_pct": null,
+      "residual_equity_at_closeout_frac_of_L": 0.5
+    },
+    {
+      "broker_leverage_m": 1,
+      "C_over_L": 0.1,
+      "account_cash_A": 1.1,
+      "gross_notional_N": 1.1,
+      "effective_leverage_on_own_capital": 11.0,
+      "adverse_move_to_closeout_pct": -50.0,
+      "adverse_move_to_total_loss_of_own_capital_pct": 9.091,
+      "residual_equity_at_closeout_frac_of_L": 0.55
+    },
+    {
+      "broker_leverage_m": 1,
+      "C_over_L": 0.25,
+      "account_cash_A": 1.25,
+      "gross_notional_N": 1.25,
+      "effective_leverage_on_own_capital": 5.0,
+      "adverse_move_to_closeout_pct": -50.0,
+      "adverse_move_to_total_loss_of_own_capital_pct": 20.0,
+      "residual_equity_at_closeout_frac_of_L": 0.625
+    },
+    {
+      "broker_leverage_m": 1,
+      "C_over_L": 0.5,
+      "account_cash_A": 1.5,
+      "gross_notional_N": 1.5,
+      "effective_leverage_on_own_capital": 3.0,
+      "adverse_move_to_closeout_pct": -50.0,
+      "adverse_move_to_total_loss_of_own_capital_pct": 33.333,
+      "residual_equity_at_closeout_frac_of_L": 0.75
+    },
+    {
+      "broker_leverage_m": 1,
+      "C_over_L": 1.0,
+      "account_cash_A": 2.0,
+      "gross_notional_N": 2.0,
+      "effective_leverage_on_own_capital": 2.0,
+      "adverse_move_to_closeout_pct": -50.0,
+      "adverse_move_to_total_loss_of_own_capital_pct": 50.0,
+      "residual_equity_at_closeout_frac_of_L": 1.0
+    },
+    {
+      "broker_leverage_m": 2,
+      "C_over_L": 0.0,
+      "account_cash_A": 1.0,
+      "gross_notional_N": 2.0,
+      "effective_leverage_on_own_capital": null,
+      "adverse_move_to_closeout_pct": -25.0,
+      "adverse_move_to_total_loss_of_own_capital_pct": null,
+      "residual_equity_at_closeout_frac_of_L": 0.5
+    },
+    {
+      "broker_leverage_m": 2,
+      "C_over_L": 0.1,
+      "account_cash_A": 1.1,
+      "gross_notional_N": 2.2,
+      "effective_leverage_on_own_capital": 22.0,
+      "adverse_move_to_closeout_pct": -25.0,
+      "adverse_move_to_total_loss_of_own_capital_pct": 4.545,
+      "residual_equity_at_closeout_frac_of_L": 0.55
+    },
+    {
+      "broker_leverage_m": 2,
+      "C_over_L": 0.25,
+      "account_cash_A": 1.25,
+      "gross_notional_N": 2.5,
+      "effective_leverage_on_own_capital": 10.0,
+      "adverse_move_to_closeout_pct": -25.0,
+      "adverse_move_to_total_loss_of_own_capital_pct": 10.0,
+      "residual_equity_at_closeout_frac_of_L": 0.625
+    },
+    {
+      "broker_leverage_m": 2,
+      "C_over_L": 0.5,
+      "account_cash_A": 1.5,
+      "gross_notional_N": 3.0,
+      "effective_leverage_on_own_capital": 6.0,
+      "adverse_move_to_closeout_pct": -25.0,
+      "adverse_move_to_total_loss_of_own_capital_pct": 16.667,
+      "residual_equity_at_closeout_frac_of_L": 0.75
+    },
+    {
+      "broker_leverage_m": 2,
+      "C_over_L": 1.0,
+      "account_cash_A": 2.0,
+      "gross_notional_N": 4.0,
+      "effective_leverage_on_own_capital": 4.0,
+      "adverse_move_to_closeout_pct": -25.0,
+      "adverse_move_to_total_loss_of_own_capital_pct": 25.0,
+      "residual_equity_at_closeout_frac_of_L": 1.0
+    },
+    {
+      "broker_leverage_m": 5,
+      "C_over_L": 0.0,
+      "account_cash_A": 1.0,
+      "gross_notional_N": 5.0,
+      "effective_leverage_on_own_capital": null,
+      "adverse_move_to_closeout_pct": -10.0,
+      "adverse_move_to_total_loss_of_own_capital_pct": null,
+      "residual_equity_at_closeout_frac_of_L": 0.5
+    },
+    {
+      "broker_leverage_m": 5,
+      "C_over_L": 0.1,
+      "account_cash_A": 1.1,
+      "gross_notional_N": 5.5,
+      "effective_leverage_on_own_capital": 55.0,
+      "adverse_move_to_closeout_pct": -10.0,
+      "adverse_move_to_total_loss_of_own_capital_pct": 1.818,
+      "residual_equity_at_closeout_frac_of_L": 0.55
+    },
+    {
+      "broker_leverage_m": 5,
+      "C_over_L": 0.25,
+      "account_cash_A": 1.25,
+      "gross_notional_N": 6.25,
+      "effective_leverage_on_own_capital": 25.0,
+      "adverse_move_to_closeout_pct": -10.0,
+      "adverse_move_to_total_loss_of_own_capital_pct": 4.0,
+      "residual_equity_at_closeout_frac_of_L": 0.625
+    },
+    {
+      "broker_leverage_m": 5,
+      "C_over_L": 0.5,
+      "account_cash_A": 1.5,
+      "gross_notional_N": 7.5,
+      "effective_leverage_on_own_capital": 15.0,
+      "adverse_move_to_closeout_pct": -10.0,
+      "adverse_move_to_total_loss_of_own_capital_pct": 6.667,
+      "residual_equity_at_closeout_frac_of_L": 0.75
+    },
+    {
+      "broker_leverage_m": 5,
+      "C_over_L": 1.0,
+      "account_cash_A": 2.0,
+      "gross_notional_N": 10.0,
+      "effective_leverage_on_own_capital": 10.0,
+      "adverse_move_to_closeout_pct": -10.0,
+      "adverse_move_to_total_loss_of_own_capital_pct": 10.0,
+      "residual_equity_at_closeout_frac_of_L": 1.0
+    },
+    {
+      "broker_leverage_m": 10,
+      "C_over_L": 0.0,
+      "account_cash_A": 1.0,
+      "gross_notional_N": 10.0,
+      "effective_leverage_on_own_capital": null,
+      "adverse_move_to_closeout_pct": -5.0,
+      "adverse_move_to_total_loss_of_own_capital_pct": null,
+      "residual_equity_at_closeout_frac_of_L": 0.5
+    },
+    {
+      "broker_leverage_m": 10,
+      "C_over_L": 0.1,
+      "account_cash_A": 1.1,
+      "gross_notional_N": 11.0,
+      "effective_leverage_on_own_capital": 110.0,
+      "adverse_move_to_closeout_pct": -5.0,
+      "adverse_move_to_total_loss_of_own_capital_pct": 0.909,
+      "residual_equity_at_closeout_frac_of_L": 0.55
+    },
+    {
+      "broker_leverage_m": 10,
+      "C_over_L": 0.25,
+      "account_cash_A": 1.25,
+      "gross_notional_N": 12.5,
+      "effective_leverage_on_own_capital": 50.0,
+      "adverse_move_to_closeout_pct": -5.0,
+      "adverse_move_to_total_loss_of_own_capital_pct": 2.0,
+      "residual_equity_at_closeout_frac_of_L": 0.625
+    },
+    {
+      "broker_leverage_m": 10,
+      "C_over_L": 0.5,
+      "account_cash_A": 1.5,
+      "gross_notional_N": 15.0,
+      "effective_leverage_on_own_capital": 30.0,
+      "adverse_move_to_closeout_pct": -5.0,
+      "adverse_move_to_total_loss_of_own_capital_pct": 3.333,
+      "residual_equity_at_closeout_frac_of_L": 0.75
+    },
+    {
+      "broker_leverage_m": 10,
+      "C_over_L": 1.0,
+      "account_cash_A": 2.0,
+      "gross_notional_N": 20.0,
+      "effective_leverage_on_own_capital": 20.0,
+      "adverse_move_to_closeout_pct": -5.0,
+      "adverse_move_to_total_loss_of_own_capital_pct": 5.0,
+      "residual_equity_at_closeout_frac_of_L": 1.0
+    },
+    {
+      "broker_leverage_m": 20,
+      "C_over_L": 0.0,
+      "account_cash_A": 1.0,
+      "gross_notional_N": 20.0,
+      "effective_leverage_on_own_capital": null,
+      "adverse_move_to_closeout_pct": -2.5,
+      "adverse_move_to_total_loss_of_own_capital_pct": null,
+      "residual_equity_at_closeout_frac_of_L": 0.5
+    },
+    {
+      "broker_leverage_m": 20,
+      "C_over_L": 0.1,
+      "account_cash_A": 1.1,
+      "gross_notional_N": 22.0,
+      "effective_leverage_on_own_capital": 220.0,
+      "adverse_move_to_closeout_pct": -2.5,
+      "adverse_move_to_total_loss_of_own_capital_pct": 0.455,
+      "residual_equity_at_closeout_frac_of_L": 0.55
+    },
+    {
+      "broker_leverage_m": 20,
+      "C_over_L": 0.25,
+      "account_cash_A": 1.25,
+      "gross_notional_N": 25.0,
+      "effective_leverage_on_own_capital": 100.0,
+      "adverse_move_to_closeout_pct": -2.5,
+      "adverse_move_to_total_loss_of_own_capital_pct": 1.0,
+      "residual_equity_at_closeout_frac_of_L": 0.625
+    },
+    {
+      "broker_leverage_m": 20,
+      "C_over_L": 0.5,
+      "account_cash_A": 1.5,
+      "gross_notional_N": 30.0,
+      "effective_leverage_on_own_capital": 60.0,
+      "adverse_move_to_closeout_pct": -2.5,
+      "adverse_move_to_total_loss_of_own_capital_pct": 1.667,
+      "residual_equity_at_closeout_frac_of_L": 0.75
+    },
+    {
+      "broker_leverage_m": 20,
+      "C_over_L": 1.0,
+      "account_cash_A": 2.0,
+      "gross_notional_N": 40.0,
+      "effective_leverage_on_own_capital": 40.0,
+      "adverse_move_to_closeout_pct": -2.5,
+      "adverse_move_to_total_loss_of_own_capital_pct": 2.5,
+      "residual_equity_at_closeout_frac_of_L": 1.0
+    },
+    {
+      "broker_leverage_m": 30,
+      "C_over_L": 0.0,
+      "account_cash_A": 1.0,
+      "gross_notional_N": 30.0,
+      "effective_leverage_on_own_capital": null,
+      "adverse_move_to_closeout_pct": -1.667,
+      "adverse_move_to_total_loss_of_own_capital_pct": null,
+      "residual_equity_at_closeout_frac_of_L": 0.5
+    },
+    {
+      "broker_leverage_m": 30,
+      "C_over_L": 0.1,
+      "account_cash_A": 1.1,
+      "gross_notional_N": 33.0,
+      "effective_leverage_on_own_capital": 330.0,
+      "adverse_move_to_closeout_pct": -1.667,
+      "adverse_move_to_total_loss_of_own_capital_pct": 0.303,
+      "residual_equity_at_closeout_frac_of_L": 0.55
+    },
+    {
+      "broker_leverage_m": 30,
+      "C_over_L": 0.25,
+      "account_cash_A": 1.25,
+      "gross_notional_N": 37.5,
+      "effective_leverage_on_own_capital": 150.0,
+      "adverse_move_to_closeout_pct": -1.667,
+      "adverse_move_to_total_loss_of_own_capital_pct": 0.667,
+      "residual_equity_at_closeout_frac_of_L": 0.625
+    },
+    {
+      "broker_leverage_m": 30,
+      "C_over_L": 0.5,
+      "account_cash_A": 1.5,
+      "gross_notional_N": 45.0,
+      "effective_leverage_on_own_capital": 90.0,
+      "adverse_move_to_closeout_pct": -1.667,
+      "adverse_move_to_total_loss_of_own_capital_pct": 1.111,
+      "residual_equity_at_closeout_frac_of_L": 0.75
+    },
+    {
+      "broker_leverage_m": 30,
+      "C_over_L": 1.0,
+      "account_cash_A": 2.0,
+      "gross_notional_N": 60.0,
+      "effective_leverage_on_own_capital": 60.0,
+      "adverse_move_to_closeout_pct": -1.667,
+      "adverse_move_to_total_loss_of_own_capital_pct": 1.667,
+      "residual_equity_at_closeout_frac_of_L": 1.0
+    }
+  ],
+  "monte_carlo": [
+    {
+      "scenario": {
+        "broker_leverage_m": 1.0,
+        "C_over_L": 0.25,
+        "sigma_annual": 0.25,
+        "mu_annual": 0.0,
+        "months": 12,
+        "beta_maintenance": 0.5,
+        "broker_financing_apr": 0.065,
+        "commission_bps_per_side": 5.0,
+        "paths": 20000
+      },
+      "p_closeout": 0.0873,
+      "p_any_positive_equity": 1.0,
+      "collateral_recovery_frac_of_L": {
+        "mean": 0.9303,
+        "median": 1.0,
+        "p10": 0.6888,
+        "p90": 1.0
+      },
+      "mean_shortfall_frac_of_L": 0.0697,
+      "p_loan_fully_collateralised": 0.6494
+    },
+    {
+      "scenario": {
+        "broker_leverage_m": 2.0,
+        "C_over_L": 0.25,
+        "sigma_annual": 0.25,
+        "mu_annual": 0.0,
+        "months": 12,
+        "beta_maintenance": 0.5,
+        "broker_financing_apr": 0.065,
+        "commission_bps_per_side": 5.0,
+        "paths": 20000
+      },
+      "p_closeout": 0.4352,
+      "p_any_positive_equity": 1.0,
+      "collateral_recovery_frac_of_L": {
+        "mean": 0.8113,
+        "median": 0.9014,
+        "p10": 0.5901,
+        "p90": 1.0
+      },
+      "mean_shortfall_frac_of_L": 0.1887,
+      "p_loan_fully_collateralised": 0.455
+    },
+    {
+      "scenario": {
+        "broker_leverage_m": 5.0,
+        "C_over_L": 0.0,
+        "sigma_annual": 0.55,
+        "mu_annual": 0.0,
+        "months": 12,
+        "beta_maintenance": 0.5,
+        "broker_financing_apr": 0.065,
+        "commission_bps_per_side": 5.0,
+        "paths": 20000
+      },
+      "p_closeout": 0.892,
+      "p_any_positive_equity": 0.999,
+      "collateral_recovery_frac_of_L": {
+        "mean": 0.4621,
+        "median": 0.4337,
+        "p10": 0.2818,
+        "p90": 1.0
+      },
+      "mean_shortfall_frac_of_L": 0.5379,
+      "p_loan_fully_collateralised": 0.104
+    },
+    {
+      "scenario": {
+        "broker_leverage_m": 5.0,
+        "C_over_L": 0.1,
+        "sigma_annual": 0.55,
+        "mu_annual": 0.0,
+        "months": 12,
+        "beta_maintenance": 0.5,
+        "broker_financing_apr": 0.065,
+        "commission_bps_per_side": 5.0,
+        "paths": 20000
+      },
+      "p_closeout": 0.892,
+      "p_any_positive_equity": 0.999,
+      "collateral_recovery_frac_of_L": {
+        "mean": 0.4979,
+        "median": 0.477,
+        "p10": 0.3099,
+        "p90": 1.0
+      },
+      "mean_shortfall_frac_of_L": 0.5021,
+      "p_loan_fully_collateralised": 0.1053
+    },
+    {
+      "scenario": {
+        "broker_leverage_m": 5.0,
+        "C_over_L": 0.25,
+        "sigma_annual": 0.55,
+        "mu_annual": 0.0,
+        "months": 12,
+        "beta_maintenance": 0.5,
+        "broker_financing_apr": 0.065,
+        "commission_bps_per_side": 5.0,
+        "paths": 20000
+      },
+      "p_closeout": 0.892,
+      "p_any_positive_equity": 0.999,
+      "collateral_recovery_frac_of_L": {
+        "mean": 0.5513,
+        "median": 0.5421,
+        "p10": 0.3522,
+        "p90": 1.0
+      },
+      "mean_shortfall_frac_of_L": 0.4487,
+      "p_loan_fully_collateralised": 0.1064
+    },
+    {
+      "scenario": {
+        "broker_leverage_m": 5.0,
+        "C_over_L": 0.5,
+        "sigma_annual": 0.55,
+        "mu_annual": 0.0,
+        "months": 12,
+        "beta_maintenance": 0.5,
+        "broker_financing_apr": 0.065,
+        "commission_bps_per_side": 5.0,
+        "paths": 20000
+      },
+      "p_closeout": 0.892,
+      "p_any_positive_equity": 0.999,
+      "collateral_recovery_frac_of_L": {
+        "mean": 0.6402,
+        "median": 0.6505,
+        "p10": 0.4226,
+        "p90": 1.0
+      },
+      "mean_shortfall_frac_of_L": 0.3598,
+      "p_loan_fully_collateralised": 0.1074
+    },
+    {
+      "scenario": {
+        "broker_leverage_m": 5.0,
+        "C_over_L": 1.0,
+        "sigma_annual": 0.55,
+        "mu_annual": 0.0,
+        "months": 12,
+        "beta_maintenance": 0.5,
+        "broker_financing_apr": 0.065,
+        "commission_bps_per_side": 5.0,
+        "paths": 20000
+      },
+      "p_closeout": 0.892,
+      "p_any_positive_equity": 0.999,
+      "collateral_recovery_frac_of_L": {
+        "mean": 0.8177,
+        "median": 0.8674,
+        "p10": 0.5635,
+        "p90": 1.0
+      },
+      "mean_shortfall_frac_of_L": 0.1823,
+      "p_loan_fully_collateralised": 0.108
+    },
+    {
+      "scenario": {
+        "broker_leverage_m": 10.0,
+        "C_over_L": 0.25,
+        "sigma_annual": 0.55,
+        "mu_annual": 0.0,
+        "months": 12,
+        "beta_maintenance": 0.5,
+        "broker_financing_apr": 0.065,
+        "commission_bps_per_side": 5.0,
+        "paths": 20000
+      },
+      "p_closeout": 0.9401,
+      "p_any_positive_equity": 0.9339,
+      "collateral_recovery_frac_of_L": {
+        "mean": 0.4207,
+        "median": 0.4462,
+        "p10": 0.0812,
+        "p90": 0.6126
+      },
+      "mean_shortfall_frac_of_L": 0.5793,
+      "p_loan_fully_collateralised": 0.0595
+    },
+    {
+      "scenario": {
+        "broker_leverage_m": 20.0,
+        "C_over_L": 0.25,
+        "sigma_annual": 0.55,
+        "mu_annual": 0.0,
+        "months": 12,
+        "beta_maintenance": 0.5,
+        "broker_financing_apr": 0.065,
+        "commission_bps_per_side": 5.0,
+        "paths": 20000
+      },
+      "p_closeout": 0.9612,
+      "p_any_positive_equity": 0.6764,
+      "collateral_recovery_frac_of_L": {
+        "mean": 0.2635,
+        "median": 0.2297,
+        "p10": 0.0,
+        "p90": 0.5817
+      },
+      "mean_shortfall_frac_of_L": 0.7365,
+      "p_loan_fully_collateralised": 0.0386
+    },
+    {
+      "scenario": {
+        "broker_leverage_m": 30.0,
+        "C_over_L": 0.25,
+        "sigma_annual": 0.55,
+        "mu_annual": 0.0,
+        "months": 12,
+        "beta_maintenance": 0.5,
+        "broker_financing_apr": 0.065,
+        "commission_bps_per_side": 5.0,
+        "paths": 20000
+      },
+      "p_closeout": 0.9681,
+      "p_any_positive_equity": 0.5023,
+      "collateral_recovery_frac_of_L": {
+        "mean": 0.1874,
+        "median": 0.003,
+        "p10": 0.0,
+        "p90": 0.5447
+      },
+      "mean_shortfall_frac_of_L": 0.8126,
+      "p_loan_fully_collateralised": 0.0319
+    },
+    {
+      "scenario": {
+        "broker_leverage_m": 5.0,
+        "C_over_L": 0.25,
+        "sigma_annual": 0.25,
+        "mu_annual": 0.0,
+        "months": 12,
+        "beta_maintenance": 0.5,
+        "broker_financing_apr": 0.065,
+        "commission_bps_per_side": 5.0,
+        "paths": 20000
+      },
+      "p_closeout": 0.771,
+      "p_any_positive_equity": 1.0,
+      "collateral_recovery_frac_of_L": {
+        "mean": 0.6642,
+        "median": 0.596,
+        "p10": 0.5078,
+        "p90": 1.0
+      },
+      "mean_shortfall_frac_of_L": 0.3358,
+      "p_loan_fully_collateralised": 0.2172
+    },
+    {
+      "scenario": {
+        "broker_leverage_m": 5.0,
+        "C_over_L": 0.25,
+        "sigma_annual": 1.0,
+        "mu_annual": 0.0,
+        "months": 12,
+        "beta_maintenance": 0.5,
+        "broker_financing_apr": 0.065,
+        "commission_bps_per_side": 5.0,
+        "paths": 20000
+      },
+      "p_closeout": 0.9504,
+      "p_any_positive_equity": 0.9511,
+      "collateral_recovery_frac_of_L": {
+        "mean": 0.4304,
+        "median": 0.4574,
+        "p10": 0.1249,
+        "p90": 0.6091
+      },
+      "mean_shortfall_frac_of_L": 0.5696,
+      "p_loan_fully_collateralised": 0.0493
+    },
+    {
+      "scenario": {
+        "broker_leverage_m": 30.0,
+        "C_over_L": 0.0,
+        "sigma_annual": 1.2,
+        "mu_annual": 0.0,
+        "months": 12,
+        "beta_maintenance": 0.5,
+        "broker_financing_apr": 0.065,
+        "commission_bps_per_side": 5.0,
+        "paths": 20000
+      },
+      "p_closeout": 0.9836,
+      "p_any_positive_equity": 0.2414,
+      "collateral_recovery_frac_of_L": {
+        "mean": 0.0746,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.3283
+      },
+      "mean_shortfall_frac_of_L": 0.9254,
+      "p_loan_fully_collateralised": 0.0164
+    }
+  ]
+}

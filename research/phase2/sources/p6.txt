@@ -1,0 +1,8 @@
+# URL     https://www.cnmv.es/portal/Consultas/Preguntas-productos-intervencion.aspx
+# final   https://www.cnmv.es/portal/Error?aspxerrorpath=/portal/Error.aspx
+# status  500  type: text/html; charset=utf-8  bytes: 1795
+
+Runtime Error
+Server Error in '/Portal' Application.
+Runtime Error
+Description: An exception occurred while processing your request. Additionally, another exception occurred while executing the custom error page for the first exception. The request has been terminated.

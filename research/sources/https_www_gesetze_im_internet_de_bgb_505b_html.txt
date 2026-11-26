@@ -1,0 +1,19 @@
+# https://www.gesetze-im-internet.de/bgb/__505b.html
+# final: https://www.gesetze-im-internet.de/bgb/__505b.html
+# status: 200  type: text/html  bytes: 5881
+
+§ 505b BGB - Einzelnorm
+zurück
+weiter
+Nichtamtliches Inhaltsverzeichnis B�rgerliches Gesetzbuch (BGB)
+§ 505b Grundlage der Kreditwürdigkeitsprüfung bei Verbraucherdarlehensverträgen
+(1) Soll der Darlehensvertrag von mehr als einem Darlehensnehmer geschlossen werden, führt der Darlehensgeber die Kreditwürdigkeitsprüfung auf der Grundlage der gemeinsamen Rückzahlungsfähigkeit der Darlehensnehmer durch.
+(2) Die Kreditwürdigkeitsprüfung erfolgt auf der Grundlage einschlägiger und genauer Informationen zu Einkommen, Ausgaben sowie anderen finanziellen und wirtschaftlichen Umständen des Darlehensnehmers, die erforderlich sind und deren Einholung in einem angemessenen Verhältnis zu der Art, der Laufzeit, der Höhe und den Risiken des Darlehens für den Darlehensnehmer steht. Die Informationen dürfen bei Allgemein-Verbraucherdarlehen keine besonderen Kategorien personenbezogener Daten gemäß Artikel 9 Absatz 1 der Verordnung (EU) 2016/679 umfassen. Der Darlehensgeber hat im Übrigen die Faktoren angemessen zu berücksichtigen, die für die Einschätzung relevant sind, ob der Darlehensnehmer seinen Verpflichtungen aus dem Darlehensvertrag voraussichtlich nachkommen kann. Bei Immobiliar-Verbraucherdarlehensverträgen darf sich die Kreditwürdigkeitsprüfung nicht hauptsächlich darauf stützen, dass der Wert der Wohnimmobilie den Darlehensbetrag übersteigt, oder auf die Annahme, dass der Wert der Wohnimmobilie zunimmt, es sei denn, der Darlehensvertrag dient zum Bau oder zur Renovierung der Wohnimmobilie.
+(3) Der Darlehensgeber ermittelt die gemäß Absatz 2 erforderlichen Informationen aus einschlägigen internen oder externen Quellen, wozu auch Auskünfte des Darlehensnehmers gehören, erforderlichenfalls auch durch Abfrage bei einer Datenbank, aber nicht aus sozialen Netzwerken. Der Darlehensgeber berücksichtigt auch die Auskünfte, die einem Darlehensvermittler erteilt wurden. Der Darlehensgeber ist verpflichtet, die Informationen in angemessener Weise zu überprüfen, soweit erforderlich auch durch Einsichtnahme in unabhängig nachprüfbare Unterlagen.
+(4) Der Darlehensgeber ist verpflichtet, die Verfahren und Angaben, auf die sich die Kreditwürdigkeitsprüfung stützt, festzulegen, zu dokumentieren und die Dokumentation aufzubewahren.
+(5) Die Bestimmungen zum Schutz personenbezogener Daten bleiben unberührt.
+zum Seitenanfang
+Impressum
+Datenschutz
+Barrierefreiheitserklärung
+Feedback-Formular

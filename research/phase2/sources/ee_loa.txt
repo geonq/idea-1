@@ -1,0 +1,6 @@
+# URL     https://www.riigiteataja.ee/en/akt/514012025001
+# final   https://www.riigiteataja.ee/en/akt/514012025001
+# status  200  type: text/html  bytes: 62113
+
+Riigi Teataja
+Riigi Teataja

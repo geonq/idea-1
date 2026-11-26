@@ -1,0 +1,77 @@
+# R36 — If Germany is closed: where in the EU/EEA can credit-backed leveraged trading be intermediated for retail?
+
+Access date for every URL: **2026-11-24**. Confidence: verified (text fetched and read) / partial (secondary source, or text only in part) / unverified.
+Law as written only; no NCA practice. Research, not a legal opinion. Not re-read for this module: R2, R8, EVIDENCE § C (BRIEF, FINAL § 4, REGULATORY_MATRIX, R7b, EVIDENCE § A were read).
+Fetched copies: `research/phase2/pdf/*.txt`, `research/phase2/sources/*.txt`. Source IDs [S#] are listed in § 6.
+
+## 1. Conclusion first
+- **None found** where the brief's structure (third-party lender + platform-controlled close-out + surviving residual debt) is lawful for retail. That mechanism is a German-contract and German-lender problem (FINAL § 3); this module only tests the EU perimeter.
+- **One lawful retail form exists, and it is not the brief's:** an investment firm or credit institution lending **its own money** to let a client trade, where it is involved in the trade.
+  CCD2 Art 2(2)(e) excludes it from consumer-credit law: "credit agreements … concluded with investment firms … or with credit institutions … for the purposes of allowing an investor to carry out a transaction relating to … financial instruments … where the investment firm or credit institution granting the credit is involved in that transaction" [S1, verified].
+  MiFID lists it as ancillary service B(2) [S2, verified] and it passports **only together with an investment service** (Art 34(1)) [S2, verified]. This is ordinary broker margin (IBKR from 4.38 %, E-26).
+- **Retail CFDs are capped at the product level in every state tested**, whatever the lending law: the AFM decree and the ESMA opinions (§ 3) show a permanent retail restriction in the NL, IE, MT, CY, LU, EE, LT and FR (and DE).
+- **Cheapest entry:** MiFID investment firm, initial capital EUR 150 000 (executes orders, may hold client money) up to EUR 750 000 (dealing on own account) [S3, verified], plus IFR own funds (not read). Not a loan licence.
+
+## 2. Lending-side perimeter (EU level, then per state)
+| Layer | Rule | Source | Conf. |
+|---|---|---|---|
+| Consumer credit, non-bank lender or broker | Art 37(1): "Member States shall ensure that creditors and credit intermediaries are subject to an adequate admission process, to registration and to supervision" — **national**, no EU passport text in CCD2 | [S1] | verified |
+| Exempt from that admission | credit institutions; payment institutions (Annex I point 4 credit lines); e-money institutions (EMD Art 6(1)(b) credit) — Art 37(2) | [S1] | verified |
+| CCD2 scope | applies from **20 Nov 2026** (Art 48(1)); excludes credit **> EUR 100 000** (Art 2(2)(c)) and the margin-credit case above | [S1] | verified |
+| Rate caps | Art 31(1): "Member States shall introduce measures … such as caps"; states report by 20 Nov 2026 | [S1] | verified |
+| Bank lending passport | credit institution may lend (consumer credit, Annex I pt 2) cross-border by branch or services (CRD Art 33) — licence passported, **host consumer-law conduct not shown to be displaced** | [S4] | verified (2013 text); host-conduct point unverified |
+| Payment-institution credit | PSD2 Art 18(4): only "ancillary and granted exclusively in connection with the execution of a payment transaction", repaid ≤ 12 months, not from client funds | [S5] | verified |
+
+## 3. Per-state table (lender licence · cap · CFD measure · passport · verdict)
+**Ireland** — Lender: credit institution (CBI); non-banks: Consumer Credit Act 1995 (as amended), CBI. Retail-credit-firm authorisation: unverified. Cap: the only statute found is for "high cost credit providers": simple interest ≤ 1 %/week and ≤ 48 %/yr, set by the Minister in 2022 [S14, verified]; **no cap for mainstream lenders found (unverified)**; fees: unverified. CFD: CBI notified a "permanent restriction … to retail clients in or from Ireland", "the same as ESMA's measures" [S9-IE, verified as opinion on the *proposed* measure of 13 Jun 2019]. MiFID firm (CBI): passport yes [S2]. **Verdict: viable only as MiFID broker lending its own money (non-CFD); not viable for third-party consumer lending.**
+
+**Netherlands** — Lender: Wft art. 2:60(1) AFM licence "krediet aan te bieden"; banks exempt, art. 2:61(1)(c) [S18=R7b, verified, 2006 text only]. Cap: statutory rate 4 % + 8 points = **12 %** from 1 Jan 2026, unchanged 1 Jul 2026; applies to all consumer credit incl. flash credit [S10, verified Rijksoverheid + VFN]; AFM cites art. 4, 6–10 Besluit kredietvergoeding [S10, partial]. Fees: the "kredietvergoeding" is the total charge, not interest only [S10, partial]. CFD: AFM decree 18 Apr 2019 Art 2: sale to retail "is restricted to circumstances where … the CFD provider requires the retail client to pay the initial margin protection … provides … margin close-out protection … provides … negative balance protection"; Art 3 bans acting "as a substitute for the CFD provider"; "The restrictions apply for an indefinite period" (the decree's title says "temporarily" — both quoted, internal tension) [S7, verified, EN translation]. **Verdict: not viable** — 12 % is below the 17.3 % German ceiling (FINAL § 2), so the required 18.5–47.4 % is further out of reach.
+
+**Malta** — Lender: Banking Act or Financial Institutions Act licence (MFSA); S.L. 378.12 does not apply to creditors holding those licences (reg. 2) [S16, verified]; new L.N. 177/178/179 of 2026 in force 20 Nov 2026, credit intermediaries need MFSA admission with head and registered office in Malta [S16b, partial]. Cap: none found (e-Justice shows an 8 % legal rate only — not a cap) [unverified]. CFD: MFSA "permanent restriction … in or from Malta", national measures "the same as ESMA's" [S9-MT, verified as opinion of 30 Jul 2019]. **Verdict: viable only for professional clients** (MiFID firm) or own-money broker margin.
+
+**Cyprus** — Lender: credit institution (CBC); non-bank consumer lenders: **unverified** — a 2026 practitioner guide says foreign non-bank lenders need no licence outside mortgage credit [S13, partial]. Cap: charging above the CBC reference rate (**11.62 % at 30 Jan 2026**) is criminal usury, credit institutions exempt; default interest ≤ 2 % under the Liberalisation of Interest Rates Law [S13, partial]. Fees: unverified. CFD: CySEC "permanent restriction … in or from Cyprus"; the national measure "do[es] not apply to CFD providers that are credit institutions" [S9-CY, verified as opinion of 27 Sep 2019]. **Verdict: viable only for professional clients; the credit-institution carve-out is a loophole to test, not to rely on.**
+
+**Lithuania** — Lender: Vartojimo kredito įstatymas No XI-1253 (Consumer Credit Law), new wording from **20 Nov 2026**; supervisor Bank of Lithuania (page blocked by Cloudflare, 403) [S12, partial]. Cap: art. 34 presumes an unreasonable cost if the interest rate > 40 % **and** other costs > 0.04 %/day, or total cost > total amount; court may reduce; penalty ≤ 0.05 %/day for ≤ 180 days [S12, partial]. Fees count (total cost of credit). CFD: LB "permanent restriction", "the same as ESMA's" [S9-LT, verified as opinion]. P2P-platform operators need own capital 0.2 % of outstanding and may lend EUR 1 000 per borrower per platform (natural-person lenders); a payment or e-money licence displaces this [S12, partial]. **Verdict: viable for the account (e-money/PSD2), not for lending to trade (PSD2 Art 18(4)).**
+
+**Estonia** — Lender: Finantsinspektsioon licenses "creditors" and "credit intermediaries" (page list verified) [S15a, verified]; the act's name and the Law of Obligations Act §§ 402 ff are secondary [S15b, unverified]. Cap: § 406² voids a contract with APR > 3× the Bank of Estonia average [S15b, **unverified** — Riigi Teataja returned an empty JS shell]. CFD: FSA "permanent restriction", same as ESMA's [S9-EE, verified as opinion]. **Verdict: not viable** (lending cap unverified; no distinct advantage).
+
+**Luxembourg** — Lender: CSSF; Code de la consommation amended by a law adopted 17 Nov 2026 (bill 8708) transposing CCD2; scope up to EUR 100 000 [S17, partial]. Cap: **none found (unverified)**. CFD: CSSF "permanent restriction", same as ESMA's [S9-LU, verified as opinion]. **Verdict: not tested far enough; "credit fund" route unverified (AIFMD loan-origination to consumers not read).**
+
+**France** — Lender: credit institution or "société de financement" (ACPR; unverified); investment firm (AMF). Usury: C. consommation L. 314-6: a loan is usurious if its TEG exceeds "de plus du tiers" the average rate; **fees, commissions and remuneration are added to the TEG** [S11, verified]. Thresholds from 20 Nov 2026: **23.60 %** (≤ EUR 3 000), **15.76 %** (EUR 3 000–6 000), **8.56 %** (> EUR 6 000) [S11, verified]. CFD: AMF "permanent restriction", same as ESMA's plus a virtual-currency definition [S9-FR, verified as opinion]; the French advertising ban for CFDs is **unverified** (AMF and Legifrance blocked: 404, Cloudflare). **Verdict: not viable** — loans above EUR 6 000 are capped at 8.56 % all-in, below the 8.64 % German peer rate.
+
+## 4. Product-intervention evidence (retail CFD leverage), quotes
+- ESMA: "NCAs' adopted measures can be permanent … apply to market participants established in other Member States that carry out business in the jurisdiction of the NCA" — passporting does not escape a host measure for CFDs [S8, verified]. Also "Those product intervention measures by NCAs replaced ESMA's prior temporary measures" [S8].
+- AFM Annex I margins: **3.33 %** (major FX pairs, ≈ 30:1), **5 %** (major indices, gold, other FX), 10 % (other commodities and indices) [S7, verified]. ESMA Decision 2018/796 is temporary: "If the measure is not renewed after 3 months, it will expire" (recital) [S6, verified]; NCA measures replaced it.
+- **Scope gap:** the measures bind CFDs only. Margin lending on cash shares is outside them, which is why § 1's lawful form exists. AFM Art 3 (anti-circumvention, "acting as a substitute for the CFD provider") would reach a platform that fronts the CFD seller.
+- **Inference (not text):** nothing read stops a consumer loan from funding the initial margin. Negative balance protection limits the client's CFD liability "to the funds in that CFD trading account" [S7], so the loan survives while the account is wiped. That is the LGD problem in FINAL § 2 with the lender, not the broker, taking the loss.
+- NCA texts verified as adopted: AFM only. CBI, MFSA, CySEC, CSSF, FSA, LB, AMF, BaFin: ESMA opinions on the proposed measures ("expected to take effect" 1 Aug–2 Oct 2019). The NCAs' own instruments: CySEC 410, BaFin 404, AMF 404, CNMV 500 — **not fetched**.
+
+## 5. Three most viable routes and what breaks first
+| # | Route | Licence / cost | What breaks first |
+|---|---|---|---|
+| 1 | **Own-money margin broker**, MiFID investment firm in IE / CY / MT, non-CFD retail margin, passported with the investment service (Art 34(1)) | Investment firm EUR 150 000–750 000 initial capital [S3] + IFR own funds (unread); lending exempt from CCD2 [S1] | The platform must be the lender and carry the credit loss from its own balance sheet — the opposite of the brief's capital-light premise. First test: IFR own funds for the credit book (unread). |
+| 2 | **Professional / high-value only**: MiFID firm (MT/CY) for professional clients, plus loans > EUR 100 000 outside CCD2 [S1] | same capital as route 1; national usury still applies (e.g. FR 8.56 % above EUR 6 000 [S11]) | The population. Elective-professional criteria were not read (unverified). A retail-sized loan is back inside CCD2; the retail CFD measure covers retail clients only (AFM Art 2). |
+| 3 | **Lithuania/Estonia e-money or payment account** for the trading wallet; lending by a bank partner | Payment/e-money institution: capital not verified; Art 37(2) exempts these from consumer-credit admission only for the narrow credit uses [S1] | PSD2 Art 18(4): credit must be "exclusively in connection with the execution of a payment transaction" and ≤ 12 months [S5]. Credit to fund a trade is not that. The lending leg remains with a licensed bank or consumer-credit lender under the state's cap. |
+
+Dropped: **Luxembourg/Ireland credit fund** — no text read on whether a fund may originate consumer credit; marked unverified.
+
+## 6. Sources
+- S1 CCD2: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L2225 (local `research/sources/…32023L2225.txt`, Arts 2, 31, 37, 48) — verified
+- S2 MiFID II Annex I, Art 34 (original text, UK mirror): https://www.legislation.gov.uk/eudr/2014/65/annex/I/adopted and …/article/34/adopted — verified (later amendments not checked)
+- S3 IFD Art 9: https://www.legislation.gov.uk/eudr/2019/2034/article/9/adopted — verified
+- S4 CRD Art 33 + Annex I: https://www.legislation.gov.uk/eudr/2013/36/article/33/adopted — verified (original text)
+- S5 PSD2 Art 18: https://www.legislation.gov.uk/eudr/2015/2366/article/18/adopted — verified
+- S6 ESMA Decision (EU) 2018/796: https://eur-lex.europa.eu/eli/dec/2018/796/oj — verified
+- S7 AFM CFD decree: https://www.afm.nl/~/profmedia/files/onderwerpen/productinterventie/productinterventie-cfd_eng.pdf; listed on https://www.afm.nl/en/sector/themas/over-het-toezicht-en-beleid-van-de-afm/toezicht-en-beleid/productinterventie — verified (still-in-force status: listed on 2026-11-24)
+- S8 ESMA product intervention: https://www.esma.europa.eu/investor-corner/product-intervention — verified
+- S9 ESMA Art 43(2) opinions: https://www.esma.europa.eu/sites/default/files/library/ + `esma-35-43-1978-esma_opinion_under_article_432_mifir_ie_cfd.pdf` (IE), `…1994-_…_mt_cfd.pdf` (MT), `…1982-_…_cy_cfd.pdf` (CY), `…1992-_…_lu_cfd.pdf` (LU), `…1966-…_ee_cfd.pdf` (EE), `…1916-…_lt_cfd.pdf` (LT), `…1990-_…_fr_cfd.pdf` (FR), `…1986-…_de_cfd.pdf` (DE) — verified as opinions on proposed measures
+- S10 NL cap: https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/bescherming-van-consumenten/wat-is-kredietvergoeding-en-wat-is-het-maximale-kredietvergoedingspercentage ; https://www.vfn.nl/algemeen/maximale-kredietvergoeding-blijft-12/ ; https://www.afm.nl/nl-nl/sector/kredietaanbieders/wet--en-regelgeving (search snippet) — verified/partial
+- S11 FR: https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2026-q4 — verified
+- S12 LT: https://www.infolex.lt/ta/142009 — partial (commercial consolidation)
+- S13 CY: https://www.legal500.com/guides/chapter/cyprus-lending-secured-finance/?export-pdf — partial
+- S14 IE: https://www.gov.ie/en/department-of-finance/press-releases/consumer-credit-amendment-act-2022-will-restrict-rates-charged-by-high-cost-credit-providers-fleming/ — verified (press release; the 2022 Regulations not read)
+- S15a https://www.fi.ee/en/banking-and-credit/regulation-credit — verified (licence types); S15b https://howtoestonia.com/credit-cards (search snippet) — unverified
+- S16 https://legislation.mt/eli/sl/378.12/eng/pdf — verified; S16b https://www.sebsauerborn.com/malta-unlocked/malta-consumer-credit-rules-2026-mfsa — partial
+- S17 https://www.dlapiper.com/en/insights/publications/2026/11/luxembourgs-new-consumer-credit-law — partial
+- S18 `research/phase1/R7b-uk-nl-comparison.md` (Wft 2:60 from Staatsblad 2006, 475) — verified, 2006 text
+- Blocked or unfetched: CySEC (410), BaFin (404), AMF (404), Legifrance and e-seimas and lb.lt (403), CNMV (500), wetten.overheid.nl (Anubis), Riigi Teataja (empty). Next checks: browser fetch of each.

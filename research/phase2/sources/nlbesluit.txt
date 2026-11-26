@@ -1,0 +1,28 @@
+# URL     https://wetten.overheid.nl/BWBR0042122/2019-04-19/
+# final   https://wetten.overheid.nl/BWBR0042122/2019-04-19/
+# status  200  type: text/html; charset=utf-8  bytes: 7812
+
+Even geduld - Wettenbank
+U bent nu hier: Wettenbank
+Even geduld, wij controleren uw browser
+We voeren eerst een korte automatische veiligheidscontrole uit. Zo helpen we onze website en inhoud beschikbaar te houden. Zodra de controle is afgerond, kunt u verder naar de pagina.
+Loading...
+Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.
+Blijft deze pagina staan? Vernieuw dan de pagina. Werkt het daarna nog niet, probeer een andere browser of
+neem contact op .
+Over deze website
+Contact
+English
+Help
+Zoeken
+Informatie hergebruiken
+Privacy en cookies
+Toegankelijkheid
+Sitemap
+Kwetsbaarheid melden
+Linked Data Overheid
+Powersearch
+MijnOverheid.nl
+Rijksoverheid.nl
+Ondernemersplein
+Werkenbijdeoverheid.nl

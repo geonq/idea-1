@@ -1,0 +1,5 @@
+# URL     https://www.cysec.gov.cy/en-GB/entities/investment-firms/product-intervention/
+# final   https://www.cysec.gov.cy/en-GB/entities/investment-firms/product-intervention/
+# status  410  type: text/html  bytes: 35
+
+The page you requested was removed.

@@ -1,0 +1,25 @@
+# https://www.gesetze-im-internet.de/bgb/__491.html
+# final: https://www.gesetze-im-internet.de/bgb/__491.html
+# status: 200  type: text/html  bytes: 8823
+
+§ 491 BGB - Einzelnorm
+zurück
+weiter
+Nichtamtliches Inhaltsverzeichnis B�rgerliches Gesetzbuch (BGB)
+§ 491 Verbraucherdarlehensvertrag
+(1) Die Vorschriften dieses Kapitels gelten für Verbraucherdarlehensverträge, soweit nichts anderes bestimmt ist. Verbraucherdarlehensverträge sind Allgemein-Verbraucherdarlehensverträge und Immobiliar-Verbraucherdarlehensverträge.
+(2) Allgemein-Verbraucherdarlehensverträge sind Darlehensverträge zwischen einem Unternehmer als Darlehensgeber und einem Verbraucher als Darlehensnehmer. Keine Allgemein-Verbraucherdarlehensverträge sind Verträge, 1. bei denen sich die Haftung des Darlehensnehmers auf eine dem Darlehensgeber zum Pfand übergebene Sache beschränkt,
+2. die von Arbeitgebern mit ihren Arbeitnehmern als Nebenleistung zum Arbeitsvertrag zu einem niedrigeren als dem marktüblichen effektiven Jahreszins (§ 16 der Preisangabenverordnung) abgeschlossen werden und anderen Personen nicht angeboten werden,
+3. die nur mit einem begrenzten Personenkreis auf Grund von Rechtsvorschriften in öffentlichem Interesse abgeschlossen werden, wenn im Vertrag für den Darlehensnehmer günstigere als marktübliche Bedingungen und höchstens der marktübliche Sollzinssatz vereinbart sind,
+4. die den in Absatz 3 Satz 1 Nummer 1 oder 2 beschriebenen Bezug zu einem Grundstück aufweisen oder bei denen es sich um Immobilienverzehrkreditverträge gemäß Absatz 3 Satz 4 handelt.
+(3) Immobiliar-Verbraucherdarlehensverträge sind entgeltliche Darlehensverträge zwischen einem Unternehmer als Darlehensgeber und einem Verbraucher als Darlehensnehmer, die 1. durch ein Grundpfandrecht oder eine Reallast besichert sind oder
+2. für den Erwerb oder die Erhaltung des Eigentumsrechts an Grundstücken, an bestehenden oder zu errichtenden Gebäuden oder für den Erwerb oder die Erhaltung von grundstücksgleichen Rechten bestimmt sind.
+Keine Immobiliar-Verbraucherdarlehensverträge sind Verträge gemäß Absatz 2 Satz 2 Nummer 2. Auf Immobiliar-Verbraucherdarlehensverträge gemäß Absatz 2 Satz 2 Nummer 3 ist nur § 491a Absatz 4 und § 495 Absatz 4 anwendbar. Keine Immobiliar-Verbraucherdarlehensverträge sind Immobilienverzehrkreditverträge, bei denen der Kreditgeber 1. pauschale oder regelmäßige Zahlungen leistet oder andere Formen der Kreditauszahlung vornimmt und im Gegenzug nur einen Betrag aus dem künftigen Erlös des Verkaufs einer Wohnimmobilie erhält oder ein Recht an einer Wohnimmobilie erwirbt und
+2. erst nach dem Tod des Verbrauchers eine Rückzahlung fordert, außer der Verbraucher verstößt gegen die Vertragsbestimmungen, was dem Kreditgeber erlaubt, den Vertrag zu kündigen.
+(4) § 358 Absatz 2 und 4 sowie die §§ 491a bis 495, 497a, 505a bis 505e und 511 sind nicht auf Darlehensverträge anzuwenden, die in ein nach den Vorschriften der Zivilprozessordnung errichtetes gerichtliches Protokoll aufgenommen oder durch einen gerichtlichen Beschluss über das Zustandekommen und den Inhalt eines zwischen den Parteien geschlossenen Vergleichs festgestellt sind, wenn in das Protokoll oder den Beschluss der Sollzinssatz, die bei Abschluss des Vertrags in Rechnung gestellten Kosten des Darlehens sowie die Voraussetzungen aufgenommen worden sind, unter denen der Sollzinssatz oder die Kosten angepasst werden können.
+(5) Die §§ 358, 359, 491a Absatz 3, 5, § 492 Absatz 1a, 3 Satz 2 und Absatz 8, die §§ 492a, 492b, 493 Absatz 7, die §§ 495, 496, 504, 505a bis 505e und 511 dieses Gesetzes sowie Artikel 247 § 6 Absatz 1 Satz 1 Nummer 11, 12, 14 bis 24 sowie § 8 Satz 1 und Artikel 247a § 2 und 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche sind nicht auf Allgemein-Verbraucherdarlehensverträge anzuwenden, die einen Darlehensvertrag, zu dessen Kündigung der Darlehensgeber wegen Zahlungsverzugs des Darlehensnehmers berechtigt ist, durch eine oder mehrere Rückzahlungsvereinbarungen ergänzen oder ersetzen, wenn durch die Rückzahlungsvereinbarung oder Rückzahlungsvereinbarungen voraussichtlich ein gerichtliches Verfahren aufgrund des Zahlungsverzugs vermieden wird und wenn der Darlehensnehmer nicht schlechter gestellt wird als durch den ursprünglichen Darlehensvertrag.
+zum Seitenanfang
+Impressum
+Datenschutz
+Barrierefreiheitserklärung
+Feedback-Formular
