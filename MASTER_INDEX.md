@@ -5,6 +5,7 @@ Living index of the research programme. Status: `open` / `running` / `drafted` /
 
 Programme started 2026-11-24. Repository: `D:\Pi\projects\talosv2`.
 Browsing: available through `analysis/tools/fetch.mjs` (Node TLS; schannel is broken).
+Entry point for readers: `README.md`. Rules for AI assistants: `AGENTS.md`.
 
 **Status rule (D-006).** A module may only be `drafted` when its file exists in
 this repository and its content was read here. A module is `self-reviewed only`

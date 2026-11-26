@@ -21,7 +21,7 @@ Read the negative first. If you only read one file, read
 |---|---|---|
 | 1 | [`FINAL_FEASIBILITY_REPORT.md`](FINAL_FEASIBILITY_REPORT.md) | The answer, the three fatal findings, the arithmetic, the surviving route |
 | 2 | [`MASTER_INDEX.md`](MASTER_INDEX.md) | Every module, its status and its file |
-| 3 | [`EVIDENCE_REGISTER.md`](EVIDENCE_REGISTER.md) | 77 evidence rows, 18 computed facts, 26 verification tasks — the source of truth for facts |
+| 3 | [`EVIDENCE_REGISTER.md`](EVIDENCE_REGISTER.md) | 76 evidence rows, 18 computed facts, 26 verification tasks — the source of truth for facts |
 | 4 | [`DECISION_LOG.md`](DECISION_LOG.md) | Every reversal and correction, dated, with its reason |
 | 5 | [`OPEN_QUESTIONS.md`](OPEN_QUESTIONS.md) | What is still unknown, and why it matters |
 | 6 | [`research/phase4/R52-money-cow.md`](research/phase4/R52-money-cow.md) | Unit economics after the PFOF ban: what a neobroker actually earns |
@@ -116,7 +116,7 @@ On any other machine, use your agent's own web tool, save the text under
 
 ## State of verification (2026-11-26)
 
-- 77 evidence rows (E-01…E-77), 18 computed facts (C-01…C-18).
+- 76 evidence rows (E-01…E-76), 18 computed facts (C-01…C-18).
 - 26 verification tasks: **15 closed, 10 partial, 1 open** (V-06, the consumer-credit
   rate series; E-25 now carries the ECB figure, so the task is narrow, not void).
 - Phase 4 closed the offshore question (R51) and the PFOF reset (R52). The open
