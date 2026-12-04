@@ -1,7 +1,7 @@
 # R5 — Layered leverage mathematics (Phase 1, existential question X2)
 
 Reproducible: `analysis/leverage_mc.py`, output `analysis/outputs/leverage_mc.json`.
-Run: `cd D:\Pi\projects\talosv2; python analysis\leverage_mc.py > analysis\outputs\leverage_mc.json`.
+Run: `cd repo root; python analysis\leverage_mc.py > analysis\outputs\leverage_mc.json`.
 Model: structural, pure stdlib, 20,000 antithetic paths per cell, daily steps.
 **Not calibrated to any real book.** The purpose is the sign and order of magnitude
 of the relationship, not a forecast.

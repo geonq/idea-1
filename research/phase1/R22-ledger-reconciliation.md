@@ -1,6 +1,6 @@
 # R22 — Financial ledger and reconciliation (conditional build)
 
-**There is one source per value, not one system that owns every value.** The broker is the **only** authoritative source for trading-account prices and observed collateral. The lender's journal controls posted loan debt and cash movements in its books; the bank statement proves bank settlement. When those sources disagree with TALOS, open a break and suspend affected decisions; never overwrite, net away, or substitute a quote to make balances agree.
+**There is one source per value, not one system that owns every value.** The broker is the **only** authoritative source for trading-account prices and observed collateral. The lender's journal controls posted loan debt and cash movements in its books; the bank statement proves bank settlement. When those sources disagree with the platform, open a break and suspend affected decisions; never overwrite, net away, or substitute a quote to make balances agree.
 
 Status: proposed controls, not partner obligations or tested delivery. Basis: `../../BUILD_SPEC.md` R21–R23; `R21-technical-architecture.md` §§ 1–4; `../../MASTER_INDEX.md` § 5 (design, not evidence).
 
@@ -51,7 +51,7 @@ Run daily after signed-off partner cutoffs and continuously check sequences/fres
 2. Match opening + movements = closing by account/currency/instrument; match bank references and broker fill/settlement/corporate-action versions. Separate timing differences from missing, conflicting or misallocated items.
 3. Create immutable break ticket showing expected and observed data, impacted account/cohort, age, owner and next checkpoint. A mismatch of identity, quantity, settled cash or usable price/collateral pages on-call immediately (proposed); pause new funding, collection effects and collateral-dependent decisions for the affected scope as applicable. Continue unaffected servicing.
 4. Lender settlements/ledger operations investigate cash and debt; broker duty desk confirms trading and valuation records; security/incident lead evaluates widespread breaks, integrity failure and major incident criteria (R23). Escalate unresolved cases at the next cutoff to lender risk and broker relationship owner; don't wait for a cutoff on customer harm.
-5. If broker and TALOS disagree, quarantine the mirror and show last known value only as stale/disputed. If broker confirms its record, rebuild from its checkpoint; if the broker record is wrong, require its versioned correction. Where FE cash differs, bank evidence goes to lender finance for controlled postings; no local edits to force a match.
+5. If broker and the platform disagree, quarantine the mirror and show last known value only as stale/disputed. If broker confirms its record, rebuild from its checkpoint; if the broker record is wrong, require its versioned correction. Where FE cash differs, bank evidence goes to lender finance for controlled postings; no local edits to force a match.
 6. Re-run the affected and downstream cuts; require two-person lender sign-off, matched source evidence and a recorded unblock. Export run result, remaining aged exceptions and all correction links; aggregate recurring breaks for trend and incident review.
 
 ## 5. Worked break cases (synthetic; no production evidence)

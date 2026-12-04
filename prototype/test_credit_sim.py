@@ -3,7 +3,7 @@
 import random
 import unittest
 
-from talos_sim import (
+from credit_sim import (
     BASE_PD36,
     COMPARISON_RATE,
     DOSSIER_PD36,

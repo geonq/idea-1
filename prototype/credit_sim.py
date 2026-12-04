@@ -9,8 +9,8 @@ the dossier (R12/R19/E-19/E-25) or labelled ASSUMPTION. Nothing here is
 calibrated to a real book, and no output may be read as a PD or an LGD.
 
 Run:
-    python prototype/talos_sim.py             # metrics for the base scenario
-    python prototype/talos_sim.py --seed 11    # a different sample
+    python prototype/credit_sim.py             # metrics for the base scenario
+    python prototype/credit_sim.py --seed 11    # a different sample
 """
 
 import argparse
@@ -197,7 +197,7 @@ def main():
     parser.add_argument("--customers", type=int, default=2000)
     args = parser.parse_args()
     self_check()
-    out = {"concept": "TALOS phase-3 prototype", "kind": "simulation",
+    out = {"concept": "the platform phase-3 prototype", "kind": "simulation",
            "assumptions": "prototype constants are labelled ASSUMPTION in the module",
            "scenarios": []}
     for rate in (COMPARISON_RATE, PRICE_CEILING_2X):

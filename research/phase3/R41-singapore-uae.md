@@ -1,11 +1,11 @@
 # R41 — Singapore and UAE: can a German-facing margin lender sit there?
 
 Fetch date for every source below: 2026-11-25 (SSO shows "Current version as at 25 Nov 2026").
-Scope: TALOS = consumer loan, loan + own capital deposited at a broker, 5:1 leveraged position.
+Scope: the platform = consumer loan, loan + own capital deposited at a broker, 5:1 leveraged position.
 Method: web_fetch / web_browse only; quotes are verbatim from the fetched text. Nothing here is legal advice.
 
 ## Bottom line
-- Singapore: the financing of exchange-listed securities is itself a MAS-regulated activity ("product financing"). A TALOS-type lender would therefore sit under a CMS licence, not a bare moneylender licence. Verified: the activity definition. Unverified: the CMS capital and fee figures, the Moneylenders Act interest cap, and any rule on lending to non-residents.
+- Singapore: the financing of exchange-listed securities is itself a MAS-regulated activity ("product financing"). A the platform-type lender would therefore sit under a CMS licence, not a bare moneylender licence. Verified: the activity definition. Unverified: the CMS capital and fee figures, the Moneylenders Act interest cap, and any rule on lending to non-residents.
 - UAE: ADGM treats "Providing Credit" as a regulated activity. DFSA (DIFC) categories could not be read (site returned 403). Whether a free-zone firm may lend to retail clients outside the UAE is not settled by anything I read.
 - No source read shows that either centre lets a licensee serve German consumers. German and EU law still apply at the borrower's end; this note does not cover them.
 
@@ -52,7 +52,7 @@ Unverified — blocked: https://www.dfsa.ae/ (HTTP 403 via web_fetch). web_brows
 Unverified — blocked: https://www.centralbank.ae (HTTP 403, Cloudflare "Just a moment..."). I did not retry through web_browse, because the DFSA browse attempt had already shown that route returns only a menu on these sites.
 
 ## 3. Comparison with E-50
-E-50 concluded that the Seychelles, Vanuatu, SVG and Belize licences are dealing licences and not lender permissions. Singapore is a different case, because the regime names lending in its own right. SFA Second Schedule lists "product financing" as a regulated activity, and the ADGM Regulations list "Providing Credit" (para 48). Both centres therefore have a licence category that matches TALOS's lending leg, unlike the offshore dealing licences in E-50. The compensating finding is that neither source read gives a permission to serve German retail clients: the MAS capital and fee figures, the moneylender interest cap and every DFSA category are unverified. A Singapore CMS licence is a real lender-grade route, but the evidence here does not show it is open to a German-facing consumer product. It is also not a quick one: s. 86(3) hands the minimum financial requirements to MAS to prescribe. The dossier should treat both centres as "lender licence exists, German consumer access unproven", which is stronger than E-50's offshore finding and weaker than an approved route.
+E-50 concluded that the Seychelles, Vanuatu, SVG and Belize licences are dealing licences and not lender permissions. Singapore is a different case, because the regime names lending in its own right. SFA Second Schedule lists "product financing" as a regulated activity, and the ADGM Regulations list "Providing Credit" (para 48). Both centres therefore have a licence category that matches the platform's lending leg, unlike the offshore dealing licences in E-50. The compensating finding is that neither source read gives a permission to serve German retail clients: the MAS capital and fee figures, the moneylender interest cap and every DFSA category are unverified. A Singapore CMS licence is a real lender-grade route, but the evidence here does not show it is open to a German-facing consumer product. It is also not a quick one: s. 86(3) hands the minimum financial requirements to MAS to prescribe. The dossier should treat both centres as "lender licence exists, German consumer access unproven", which is stronger than E-50's offshore finding and weaker than an approved route.
 
 ## Single checks that would settle the open points
 - Interest cap and non-resident borrowers: read Moneylenders Act ss. 5, 36 and 51 at https://sso.agc.gov.sg/Act/MA2008 (needs a retry; the server returned 202 empty).

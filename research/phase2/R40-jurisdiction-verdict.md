@@ -5,7 +5,7 @@ EU (R36) and offshore (R38). This is the phase-2 addendum to
 `FINAL_FEASIBILITY_REPORT.md` § 10; Germany stays the negative case.
 
 **The question, once, so every row is comparable.** Test the same three
-functions for each jurisdiction: (1) may TALOS lend to the customer; (2) may it
+functions for each jurisdiction: (1) may the platform lend to the customer; (2) may it
 hold and realise the customer's securities on default; (3) what price band does
 the law permit. The product needs all three at once.
 
@@ -60,10 +60,10 @@ position; every route that keeps the loan turns out to have no price that works.
   securities and a price above the verified default rate. R38 found none: the
   Seychelles and Vanuatu licences are dealing licences, and St Vincent refuses
   forex outright.
-- A broker arrangement that pays TALOS for the software *and* shares the margin
+- A broker arrangement that pays the platform for the software *and* shares the margin
   economics. No partner offer exists; R2/R21 assume no commission.
 
-**Verdict.** The question "can TALOS do this, and where?" has one answer in
+**Verdict.** The question "can the platform do this, and where?" has one answer in
 every jurisdiction tested: **only as the licensed margin account it was trying to
 avoid.** Germany says no directly. The US caps it at the broker's own 50 %. The
 EU permits it only as an investment firm's own credit, at capital the firm must

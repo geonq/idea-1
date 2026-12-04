@@ -230,7 +230,7 @@ registration is not a lender licence (TX Fin. Code 393.001(3)). What the LLC
 cannot do is exceed the LTV or escape the state usury and CSO rules, and the
 carrying broker's Reg T 50 % initial / FINRA 4210 25 % maintenance still
 governs the position. So the US answer is a **size cap, not an actor ban** — and
-the clean route is the carrying broker's own margin credit with TALOS paid a
+the clean route is the carrying broker's own margin credit with the platform paid a
 fixed software fee, which replaces the default-triggered close-out and the
 origination commission. (E-46, R37 § 5)
 
@@ -301,8 +301,8 @@ conduct rules for investment firms sit in WpHG §§ 63, 70, not in the WpIG
 provisions we had cited.
 ## D-027 (2026-11-24, lead) — The architecture keeps control with the broker/ledger, and DORA has deadlines
 
-R21–R23 settled the build direction: TALOS is read-only on the brokerage side,
-prices and collateral stay with the broker, debt with the lender. Giving TALOS
+R21–R23 settled the build direction: the platform is read-only on the brokerage side,
+prices and collateral stay with the broker, debt with the lender. Giving the platform
 authority to close positions is the build-stopper (V-18 § 5), and it is now
 excluded from the architecture rather than "handled by contract".
 
@@ -398,7 +398,7 @@ statute excludes. `FINAL_FEASIBILITY_REPORT.md` § 10 and the matrix § 1 say so
 
 ## D-033 (2026-11-24, lead) — Phase 3: the mechanism runs, and the pool decides its sign
 
-`prototype/talos_sim.py` implements the brief's phase-3 prototype: the
+`prototype/credit_sim.py` implements the brief's phase-3 prototype: the
 affordability gate, a 5:1 position at 55 % annual volatility with the broker's
 50 %-equity close-out, default with full recourse, and the lender's per-loan
 economics. Decisions taken and why:

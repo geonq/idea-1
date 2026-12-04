@@ -2,7 +2,7 @@
 
 *Credit-backed leveraged trading infrastructure — falsification programme*
 
-Programme: 2026-11-24, `D:\Pi\projects\talosv2`. Modules R1–R34 as indexed in
+Programme: 2026-11-24, `repo root`. Modules R1–R34 as indexed in
 `MASTER_INDEX.md`. Evidence: `EVIDENCE_REGISTER.md` (55 evidence rows + 17
 computed facts + 26 verification tasks). Decisions: `DECISION_LOG.md`.
 Method: primary texts fetched and quoted; no number in this report is quoted
@@ -257,7 +257,7 @@ credit product that rents them.
 | Child verification (V-26, competitor/international) | `research/verification/V-26-competitors-intl.md` |
 | Phase-2 routes | `research/phase2/R36-eu-alternatives.md` … `R40-jurisdiction-verdict.md` |
 | Longevity model | `python analysis/longevity_mc.py` -> `research/phase2/R39-business-longevity.md` |
-| Phase-3 prototype | `python prototype/talos_sim.py`; tests: `python -m unittest discover -s prototype -p "test_*.py"` (9 pass) |
+| Phase-3 prototype | `python prototype/credit_sim.py`; tests: `python -m unittest discover -s prototype -p "test_*.py"` (9 pass) |
 | Coverage audit | `COMPLIANCE_AUDIT.md` |
 
 *Limitations, stated plainly: the legal analysis is research, not a legal
@@ -273,7 +273,7 @@ them.*
 The grid is `REGULATORY_MATRIX.md` § 2 and `research/phase2/R40-jurisdiction-verdict.md`;
 this section repeats only the decisive line.
 
-| Route | May TALOS lend? | May it realise the collateral? | Price band |
+| Route | May the platform lend? | May it realise the collateral? | Price band |
 |---|---|---|---|
 | Germany | No — lending needs KWG § 32 (E-08); securities credit needs WpIG § 15 plus an investment-service permission (E-05/E-06). § 34c GewO is brokerage, not this loan (E-09) | Only the broker's clearing (§ 290 BGB) | 8.64 % peer, 17.28 % ceiling |
 | United States | Yes, by an LLC, **but only to 50 % of the margin stock's value** (E-46) | Only the broker's own close-out (V-18) | Must fit the 50 % LTV |
@@ -304,7 +304,7 @@ cash exhaustion dominates. So the survival rate is a financing assumption
 with a stop after the first miss, ≈2.1/year effective; ACV €130k, burn
 €9k/month, 55 % seed market), not a measured product outcome.
 
-**The same arithmetic, running.** `prototype/talos_sim.py` (phase 3) executes
+**The same arithmetic, running.** `prototype/credit_sim.py` (phase 3) executes
 the mechanism: an affordability gate, a 5:1 position at 55 % volatility with
 the broker's 50 %-equity close-out, full-recourse default handling and the
 lender's per-loan economics. It inverts consistently with the corridor: at a
@@ -361,7 +361,7 @@ verdict.
    instruction and cancellation rights; (3) Satz 4 adds a domestic
    service-of-documents agent only for a **material** outsourcing whose provider
    sits in a third country; (4a) lets BaFin act against the provider directly.
-   Those are the terms a lender partner would impose on TALOS (V-14, R43 § 1).
+   Those are the terms a lender partner would impose on the platform (V-14, R43 § 1).
 5. **Two jurisdictions do have a lender licence — neither proves access to
    German retail.** Singapore's SFA Second Schedule lists "product financing"
    and ADGM's FSMR lists "Providing Credit", unlike the offshore dealing

@@ -1,16 +1,39 @@
-# TALOS — credit-backed leveraged trading
+# Idea #1: Credit-Backed Leveraged Trading
 
-Private research dossier on a proposed German product: let retail customers borrow
-consumer credit, deposit it into a trading account and leverage it with a broker.
-This repository is the falsification record, not a pitch deck.
+**Status:** `Archived (Falsified)` · **Scope:** `DE / EU / US / Cayman` · **Evidence:** `76 primary sources · 52 modules · 6 Python models`
 
-**Verdict (phase 1–3, as of 2026-11-26):** the concept as briefed is not feasible
-and not investable as an independent credit intermediary. The only retail-legal form
-is a **licensed firm's own margin account** — a broker or Kreditinstitut lending
-against its own depot, under its own close-out. A third party cannot lend into a
-leveraged account, keep a residual claim after the broker liquidates, and enforce it.
-Phase 4 adds the strategy layer: what is lawful, what prices, and what actually earns
-money once Payment for Order Flow is gone (1 July 2026).
+> **TL;DR:** We researched a high-conviction retail fintech thesis (credit-backed leveraged trading + loan-interest arbitrage), mapped the full go-to-market and fundraising engine, and then ran a rigorous statutory and quantitative falsification before writing production code. Every high-margin angle hit a hard wall of law or unit economics, so we killed it cleanly and published the full dossier.
+
+---
+
+## Founder's Statement
+
+We didn't put this together as an academic exercise. **We genuinely planned to launch it.** We hadn't built the production app yet because we wanted to stress-test the thesis first, but the product design, capital model, and fundraising strategy were already mapped out, including a people-finder pipeline for highly personalized outreach to VCs and angel investors. The goal was simple: find a real structural gap in retail markets, squeeze margin out of a tight space through sharp product mechanics, and move fast.
+
+Two angles made this look like a massive opportunity on paper:
+
+1. **Leveraged Retail Psychology & Access:** Under-capitalised retail traders don't want another research terminal. They want buying power, margin, and instant access inside a frictionless UI. Pairing credit access with a *"miss a payment, we close your position"* enforcement trigger sits right on top of retail overconfidence and loss aversion, creating a powerful acquisition and repayment hook.
+2. **Loan-Interest & Flow Arbitrage:** Source cheap capital, lend to high-velocity retail traders, capture both the interest spread and brokerage flow, and use position liquidation to cap credit loss, scaling across the US and EU with an offshore/Cayman capital structure.
+
+We pushed the incentive design right up to the regulatory perimeter to see what would actually clear. **Both angles broke on verified primary law and unit-economics math:**
+
+| Angle | What breaks it (verified) | Bottom line |
+|---|---|---|
+| **Regulatory perimeter** | DE/EU securities-credit licensing (`WpIG § 2(3) Nr. 2`, €750k capital, `§ 15(7)` entity split), consumer affordability & conduct rules (`BGB §§ 505a-505d`, `WpHG § 63(1)`), US `Reg U` (50% LTV cap on indirect security) + `Reg X` (extends margin rules to offshore lenders), and US state usury/lending caps. | Regulators specifically closed the exact behavioural loop the product relies on. Even Cayman (no local lending licence) breaks at the marketing layer because BaFin and US rules attach to where the customer sits. |
+| **Spread & close-out math** | Real funding costs (4.43% secured / 7-9% non-bank warehouse) vs. 74-89% retail leveraged loss rates (ESMA). At 5x leverage, the broker's own margin engine liquidates **89%** of 12-month paths before a third-party close-out ever fires, and 3/3 broker contracts read ban third-party liquidation rights. | Once the position is already closed by the broker, *"miss a payment, we close your position"* loses its leverage. **0 of 36** lawful price combinations cover expected losses (`analysis/price_corridor.py`). |
+
+**The takeaway:** You don't just need good ideas. You need the discipline to decide when a good idea shouldn't be done, so you don't lose in the long run. Instead of burning 18 months and investor capital running into a brick wall, we tore our own thesis apart in a week using primary statutes, real broker contracts, and reproducible Monte Carlo models.
+
+If you're working on retail brokerage, margin/Lombard infrastructure, or consumer credit (especially post-PFOF ban in the EU), this repo is a complete map of retail leverage psychology, loan/margin unit economics, and where the real legal boundaries sit.
+
+---
+
+**Verdict (phase 1-4, as of 2026-12-04):** the concept as briefed is not feasible
+and not investable as an independent credit intermediary in Germany, the EU, the US,
+or via an offshore/Cayman front end. The only retail-legal form is a **licensed firm's
+own margin account**: a broker or Kreditinstitut lending against its own depot, under
+its own close-out. Phase 4 adds the strategy layer: what is lawful, what prices, and
+what actually earns money once Payment for Order Flow is gone (1 July 2026).
 
 Read the negative first. If you only read one file, read
 [`FINAL_FEASIBILITY_REPORT.md`](FINAL_FEASIBILITY_REPORT.md).
@@ -37,7 +60,7 @@ Read the negative first. If you only read one file, read
 | `research/verification/` | The verification tasks that were executed as separate files (V-11, V-18, V-21, V-26) |
 | `research/sources/` | Every fetched primary text, verbatim, with `fetch-manifest.txt`; `v18/`, `v18pdf/`, `phase2/` hold term sheets and competitor documents |
 | `analysis/` | The Python models behind the numbers: price corridor, break-even, credit cohorts, leverage Monte Carlo, longevity Monte Carlo, and their JSON outputs |
-| `prototype/` | `talos_sim.py`: the mechanism run end to end on synthetic customers, with 9 tests |
+| `prototype/` | `credit_sim.py`: the mechanism run end to end on synthetic customers, with 9 tests |
 | root | The registers: evidence, hypotheses, risks, regulatory matrix, competitors, partners, compliance audit, build spec, brief, decision log |
 
 ## The verdict at a glance
@@ -92,7 +115,7 @@ python analysis/breakeven_default.py  # break-even default rate by LGD and price
 python analysis/credit_model.py       # 36-month cohort scenarios
 python analysis/leverage_mc.py         # layered-leverage ruin and recovery
 python analysis/longevity_mc.py        # 10-year survival, vendor vs lender
-python prototype/talos_sim.py           # end-to-end mechanism, JSON output
+python prototype/credit_sim.py           # end-to-end mechanism, JSON output
 python -m unittest discover -s prototype -p "test_*.py"
 ```
 
@@ -138,6 +161,6 @@ descriptive.
 
 ## Status
 
-Private repository, shared with the co-founder. No secrets, no client data, no
+Public archive and falsification dossier. No secrets, no client data, no
 credentials in this repository; `.env*`, keys and caches are git-ignored. The dossier
-is decision support for the founders, not legal, tax or investment advice.
+is research and decision support, not legal, tax or investment advice.

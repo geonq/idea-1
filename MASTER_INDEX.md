@@ -3,7 +3,7 @@
 Living index of the research programme. Status: `open` / `running` / `drafted` /
 `verified` / `blocked`. Owner = module id (see `BRIEF.md`).
 
-Programme started 2026-11-24. Repository: `D:\Pi\projects\talosv2`.
+Programme started 2026-11-24. Repository: `repo root`.
 Browsing: available through `analysis/tools/fetch.mjs` (Node TLS; schannel is broken).
 Entry point for readers: `README.md`. Rules for AI assistants: `AGENTS.md`.
 
@@ -149,7 +149,7 @@ Every module below exists as a file in this repository and was read here.
 | R8/R17/R21–R26 Build | `BUILD_SPEC.md` | design, not evidence |
 | R32 Red team | `RED_TEAM_REPORT.md` | drafted; strongest objection recorded |
 | R33 Hypothesis register | `BUSINESS_HYPOTHESES.md` | drafted (H01–H20, each with its best evidence) |
-| Phase-3 prototype | `prototype/talos_sim.py` + `test_talos_sim.py` + `README.md` | runs; 9 tests pass; sign inverts at the dossier's default proxy |
+| Phase-3 prototype | `prototype/credit_sim.py` + `test_credit_sim.py` + `README.md` | runs; 9 tests pass; sign inverts at the dossier's default proxy |
 | R34 Quality loop | `DECISION_LOG.md` | running (D-001–D-035) |
 | Verification (children) | `research/verification/V-21-case-law-and-usury.md`, `...V-18-broker-pledge.md`, `...V-26-competitors-intl.md`; `research/phase3/R43–R51` | 26 tasks: 15 closed, 10 partial, 1 without a source-based answer (register § C, 2026-11-25) |
 | Final report | `FINAL_FEASIBILITY_REPORT.md` | complete, corrected after red team #2 (D-026–D-028); phase-2 addenda § 10–11 (D-029–D-031); phase-3 prototype § 11 (D-033); statute addendum § 12 and audit fixes (D-035) |

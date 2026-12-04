@@ -61,7 +61,7 @@ Result for V-08: I could verify one distributor with a quoted rate (IBKR, margin
 
 **V-26 did not move.** I could not read any entry in the register, so I cannot say whether any German firm holds a § 15 permission with the credit-granting add-on. Unverified — one check that would settle it: run the BaFin Unternehmensdatenbank search in a normal browser, filter on "Wertpapierinstitut" and read the permission text for "Kreditgewährung" in the Wertpapiernebendienstleistungen list (WpIG § 2 Abs. 3 lists it; not fetched here, so also Unverified). Whether a permission exists also affects whether a non-bank can lend against a depot at all, so do not treat V-26 as closed.
 
-## Summary for Talos
+## Summary for the platform
 
 All figures above are proxies or Unverified marks; none is a market-size estimate.
 

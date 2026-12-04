@@ -73,7 +73,7 @@ the rule forbids the sale, however it is sourced.
 
 | Channel | Lawful? | Why |
 |---|---|---|
-| Direct B2B sale of software to a licensed lender/broker | Yes | TALOS sells a tool; the lender keeps the duty |
+| Direct B2B sale of software to a licensed lender/broker | Yes | the platform sells a tool; the lender keeps the duty |
 | Partner channel via a BaaS/BSP | Yes in principle | Same, plus the partner’s licence |
 | Affiliate / finfluencer recruitment | **Unverified and high risk** | Paid recruitment of consumer credit can trigger § 34k and UWG; conduct risk lands on the platform |
 | Marketplace advertising to consumers | **No as designed** | Advertising targets the population the conduct rule excludes |

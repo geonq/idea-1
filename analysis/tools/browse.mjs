@@ -8,7 +8,7 @@
  * (D:\Pi\pi-ecosystem\node_modules) and the browser build is already on disk,
  * so no download is needed.
  *
- * Usage (from D:\Pi\projects\talosv2):
+ * Usage (from repo root):
  *   node analysis/tools/browse.mjs <url> [--wait ms] [--scroll n] [--links]
  *                                  [--max chars] [--out file] [--shot png]
  *   node analysis/tools/browse.mjs --search "query" [--max 20000]
@@ -28,7 +28,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 
 const CHROME =
-  process.env.TALOS_CHROME ||
+  process.env.BROWSE_CHROME ||
   `${process.env.LOCALAPPDATA}\\ms-playwright\\chromium-1228\\chrome-win64\\chrome.exe`;
 
 const args = process.argv.slice(2);

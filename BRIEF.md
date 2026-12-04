@@ -1,4 +1,4 @@
-# TALOS — Research Brief (read this first, every subagent)
+# the platform — Research Brief (read this first, every subagent)
 
 ## What we are researching
 
@@ -22,7 +22,7 @@ all fail with `SEC_E_NO_CREDENTIALS`. **Node's fetch works.** Use:
     node analysis/tools/fetch.mjs <url> [--max 40000] [--links] [--grep PATTERN]
     node analysis/tools/fetch.mjs --batch urls.txt --out research/sources
 
-Always fetch from `D:\Pi\projects\talosv2` (all paths relative to it).
+Always fetch from `repo root` (all paths relative to it).
 
 ## Evidence rules (non-negotiable)
 

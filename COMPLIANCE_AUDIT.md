@@ -23,7 +23,7 @@ rather than pretending it is answered.
 | §1 Role and mandate | met | `BRIEF.md`; decision log shows the owner's questions re-routed the work (D-007, D-021, D-028a) |
 | §2 Method | met | every material claim carries a source, date, jurisdiction and confidence in the module and `EVIDENCE_REGISTER.md`; no number was populated from memory (matrix rule) |
 | §3 Phase 0 | met | launch jurisdiction = DE (D-002); modules R1–R34 allocated; gaps logged in `OPEN_QUESTIONS.md` |
-| §3 Phase 3 | met | `prototype/talos_sim.py` + `test_talos_sim.py` + `README.md`: the underwriting gate, 5:1 execution, broker close-out and full-recourse claim run end to end; 9 tests pass. At the dossier's 82 % default proxy both lawful prices lose money per loan |
+| §3 Phase 3 | met | `prototype/credit_sim.py` + `test_credit_sim.py` + `README.md`: the underwriting gate, 5:1 execution, broker close-out and full-recourse claim run end to end; 9 tests pass. At the dossier's 82 % default proxy both lawful prices lose money per loan |
 | §4 Economic foundation | met | `R1` + `analysis/` |
 | §5 Competitor intelligence | **partial** | 44 firms in 13 jurisdictions with URLs and confidence (`COMPETITOR_DATABASE.md`, 72 lines); private valuations and funding terms are "not established" — public filings only |
 | §6 Regulatory (DE) | met | `R2` (323 lines): licence, capital, 34c/34f, CCD2, deposit business |

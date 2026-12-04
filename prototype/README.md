@@ -7,11 +7,11 @@ on synthetic customers, in pure standard-library Python.
 ## Run
 
 ```
-python prototype/talos_sim.py
+python prototype/credit_sim.py
 python -m unittest discover -s prototype -p "test_*.py"
 ```
 
-`talos_sim.py` prints JSON for four cases: peer price (8.64 %) and ceiling
+`credit_sim.py` prints JSON for four cases: peer price (8.64 %) and ceiling
 price (17.28 %), each against an applicant pool with a 20 % 36-month default
 assumption and against the dossier's 82 % proxy (E-27). The second pair is the
 point.
@@ -61,7 +61,7 @@ as a running mechanism instead of a paragraph.
 
 ## Files
 
-- `talos_sim.py` — model, `--seed`, `--customers`; JSON on stdout.
-- `test_talos_sim.py` — the invariants: affordability gate, non-negative
+- `credit_sim.py` — model, `--seed`, `--customers`; JSON on stdout.
+- `test_credit_sim.py` — the invariants: affordability gate, non-negative
   residual, close-out under stress, seed reproducibility, and the sign
   inversion at the dossier's default proxy.

@@ -18,7 +18,7 @@ Umfang … wird dem Kunden vor der Erbringung … unmissverständlich offen gele
 § 70(2): "Zuwendungen … sind Provisionen, Gebühren oder sonstige
 Geldleistungen sowie alle nichtmonetären Vorteile."
 
-**Application.** A fee that the broker pays TALOS per trade (or that TALOS pays
+**Application.** A fee that the broker pays the platform per trade (or that the platform pays
 the broker per trade) is paid by a third party that is not acting on the
 customer's behalf. It is therefore a `Zuwendung` in the statutory sense — both
 when received and when granted (§ 70(1) covers "annehmen oder … gewähren").
@@ -72,7 +72,7 @@ leverage descriptor, not on the verdict, which does not rest on it.
 
 **Text.** IBKR Ireland's rate table (2026-11-24): `EUR 0 ≤ 90,000 — 3.988% (BM + 1.5%)`; 90,000-900,000 — 3.488%; 900,000-44m — 3.238%. The table read `3.999%` a few hours earlier — the rate is benchmark-plus-spread and moves. The same page warns: `Losses may exceed the value of your original investment.` comdirect (E-38) quotes 6.55%, Consorsbank (E-39) 7.55%.
 
-**Finding.** Broker margin (`Wertpapierkredit`) is available to the German retail customer today at 4.0-7.6 %, roughly a quarter to a third of the price the concept needs (24-31 %, C-14). The warning is consistent with full recourse, and negative balance protection is the CFD-specific retail measure (E-19), not a margin-loan feature — but the warning is not the loan contract, which was not read, so V-02 is **partial**. What stands: the target customer can already borrow more cheaply than TALOS could lend, which is the `who is left` finding in the report. Confidence: high for the rates, medium for the recourse wording.
+**Finding.** Broker margin (`Wertpapierkredit`) is available to the German retail customer today at 4.0-7.6 %, roughly a quarter to a third of the price the concept needs (24-31 %, C-14). The warning is consistent with full recourse, and negative balance protection is the CFD-specific retail measure (E-19), not a margin-loan feature — but the warning is not the loan contract, which was not read, so V-02 is **partial**. What stands: the target customer can already borrow more cheaply than the platform could lend, which is the `who is left` finding in the report. Confidence: high for the rates, medium for the recourse wording.
 
 ## What this changes in the repository
 
