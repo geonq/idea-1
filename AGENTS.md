@@ -1,4 +1,6 @@
-# AGENTS.md
+#Read `CODEMAP.md` first to find where code lives and how to verify it; update it in the same PR when files move (`python check_codemap.py` fails on stale paths).
+
+ AGENTS.md
 
 Instructions for AI assistants working in this repository. Read this before editing
 anything. The human version is [`README.md`](README.md).
